@@ -2,6 +2,8 @@ An example for monitoring syslog
 
 edit the following file:
 
+create it if not already created beforehand
+
 `vi /etc/logstash/conf.d/logstash_syslogs.conf`
 
 ```
@@ -46,5 +48,10 @@ Start the LogStash service:
 
 or restart if was already started
 `systemctl restart logstash.service`
+
+
+The logs location:
+
+`/var/log/logstash/logstash.log`
 
 
