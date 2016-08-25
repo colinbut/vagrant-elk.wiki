@@ -1,3 +1,7 @@
+This is needed if you setup a logstash-forwarder (which mostly you would do) to send log files from your client server machines (hosting your application) to the logging system monitoring server (hosting the ELK stack).
+
+This is because the logstash-forwarder uses SSL certificate for validating the logstash server identity.
+
 Prior to creating SSL Certificate, need to add the IP address of the logstash server to the OpenSSL config file
 
 ` vi /etc/pki/tls/openssl.cnf`
